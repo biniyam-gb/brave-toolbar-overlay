@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Brave Toolbar Companion</string>
+    <string name="accessibility_service_name">Brave toolbar overlay</string>
+    <string name="accessibility_description">Displays a customizable toolbar only while Brave Browser is in the foreground. The service uses accessibility information to activate browser controls.</string>
+</resources>
